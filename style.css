@@ -1,0 +1,67 @@
+ body{
+   background: #EEAECA;
+background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+background-attachment: fixed;
+margin: 0;
+font-family: 'Times New Roman', Times, serif;
+ }
+
+ #form{
+    width: 400px;
+    margin: 20vh auto 0 auto;
+    background-color: lavenderblush;
+    border-radius: 5px;
+    padding: 30px;
+ }
+
+ h1{
+    text-align: center;
+    color: crimson;
+ }
+
+ #form button{
+    background-color: crimson;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid black;
+    border-radius: 7px;
+    padding: 7px;
+    margin: 20px 0px;
+    cursor:pointer;
+    width: 100%;
+    font-size: 20px;
+ }
+
+ .inp-gp{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    
+ }
+
+ .inp-gp input{
+    border-radius: 5px;
+    font-size: 15px;
+    margin-top: 5px;
+    padding: 4px;
+    border: 2px solid blueviolet;
+ }
+
+ .inp-gp input:focus{
+    outline:none;
+ }
+
+ .inp-gp .error{
+    color: red;
+    font-size: 15px;
+    font-family: monospace;
+    margin-top: 3px;
+ }
+
+ .inp-gp.success input{
+    border-color: green;
+ }
+
+ .inp-gp.error input{
+    border-color: red;
+ }
